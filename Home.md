@@ -6,7 +6,10 @@ It is run from the command line. It can be plugged as a context menu to file man
 
 YAD (GUI creation) is used to draw the window.
 
-It is possible to translate the script code into other languages. There is a template for translation.
+It is possible to translate the script code into other languages.
+
+There is a template for translation.
+
 Installation as usual, localization files in `/usr/share/locale/`, script file in `/usr/bin/`.
 
 ![](https://github.com/VlaSard/pkginfo/blob/main/images/screen01.png)
