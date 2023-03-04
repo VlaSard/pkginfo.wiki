@@ -2,7 +2,7 @@
 
 The script is a wrapper script for pacman. It allows you to view information about packages, both installed on the system and packages from files.
 
-<img src="https://github.com/VlaSard/pkginfo/blob/main/screenshot/screen01.png" height="500">
+<img src="https://github.com/VlaSard/pkginfo/blob/main/screenshot/screen.png" height="500">
 
 It is run from the command line. It can be plugged as a context menu to file managers with the ability to view only information from the package file. In the directory nautilus there is a file to connect to the context menu of this manager.
 
